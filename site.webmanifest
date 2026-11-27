@@ -1,0 +1,8 @@
+{
+  "name": "Consilium Partners",
+  "short_name": "Consilium",
+  "icons": [{ "src": "assets/img/logo/apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png" }],
+  "theme_color": "#0E3B2E",
+  "background_color": "#FFFFFF",
+  "display": "browser"
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/about.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/contact.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/expertise.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/expertise/due-diligence.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/expertise/government-affairs.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/expertise/implementation-coordination.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/expertise/market-entry.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/legal-notice.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/privacy-policy.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/sectors.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://www.example.com/solutions.html</loc><lastmod>2026-11-27</lastmod></url>
+</urlset>
